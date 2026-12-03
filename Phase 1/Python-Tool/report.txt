@@ -1,0 +1,15 @@
+==================================================
+ SSH LOG ANALYSIS REPORT
+==================================================
+Failed logins:     5
+Successful logins: 1
+
+Top 5 IPs by failed attempts:
+  192.168.1.50       5
+
+Top 5 targeted usernames:
+  root               4
+  admin              1
+
+[!] Possible brute-force IPs (>= 3 failures):
+  192.168.1.50       5  <- also had a SUCCESSFUL login!

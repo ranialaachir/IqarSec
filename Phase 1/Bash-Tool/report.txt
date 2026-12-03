@@ -1,0 +1,36 @@
+Linux Security Report - DELL - 2026-12-03 20:26:29
+
+=== Current user ===
+  [INFO] Running as root (full checks enabled)
+
+=== SSH configuration ===
+  [INFO] sshd_config not found or not readable - skipping
+
+=== Accounts with UID 0 ===
+  [OK]   Only root has UID 0
+
+=== Empty passwords ===
+  [OK]   No accounts with empty passwords
+
+=== Firewall ===
+  [WARN] No firewall tool detected
+
+=== Listening ports ===
+  udp 127.0.0.54:53
+  udp 127.0.0.53%lo:53
+  udp 10.255.255.254:53
+  udp 127.0.0.1:323
+  udp [::1]:323
+  tcp 127.0.0.53%lo:53
+  tcp 10.255.255.254:53
+  tcp 127.0.0.54:53
+  tcp *:1521
+
+=== World-writable files in /etc ===
+  [OK]   No world-writable files found
+
+=== SUID binaries ===
+  [INFO] 14 SUID files found in /usr, /bin, /sbin (review unusual ones)
+
+=== Summary ===
+  1 warning(s) found - review the [WARN] lines above.

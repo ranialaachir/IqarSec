@@ -1,0 +1,24 @@
+==================================================
+ SSH LOG ANALYSIS REPORT
+==================================================
+Failed logins:     300
+Successful logins: 2
+
+Top 5 IPs by failed attempts:
+  192.0.2.44         81
+  45.33.32.156       76
+  198.51.100.23      75
+  203.0.113.7        68
+
+Top 5 targeted usernames:
+  admin              41
+  test               41
+  oracle             41
+  git                36
+  root               36
+
+[!] Possible brute-force IPs (>= 10 failures):
+  192.0.2.44         81
+  45.33.32.156       76  <- also had a SUCCESSFUL login!
+  198.51.100.23      75
+  203.0.113.7        68

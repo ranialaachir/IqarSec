@@ -1,0 +1,4 @@
+Dec  3 08:00:01 srv sshd[1]: Server listening on 0.0.0.0 port 22.
+Dec  3 08:10:00 srv sshd[2]: Accepted publickey for oki from 10.0.0.5 port 60000 ssh2
+Dec  3 08:20:00 srv sshd[3]: Failed password for oki from 10.0.0.5 port 60001 ssh2
+Dec  3 08:30:00 srv CRON[4]: pam_unix(cron:session): session opened for user root
